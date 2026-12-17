@@ -4,5 +4,5 @@
 * Low-Level & OS Developer
 
 # About
-* Name: dreamy
+* Name: Dreamy
 * Age: 14
